@@ -8,6 +8,8 @@ author_profile: true
 
 |Date        | Event | Session|
 |--------|-------|--------|
+| Oct 2025 | [IBM TechXchange](https://www.ibm.com/community/ibm-techxchange-conference/) | [Managing Infrastructure as code with IBM Terraform for Z and LinuxONE](https://reg.tools.ibm.com/flow/ibm/techxchange25/sessioncatalog/page/sessioncatalog/session/1752093574245001diMx) | 
+| Oct 2025 | [IBM TechXchange](https://www.ibm.com/community/ibm-techxchange-conference/) | [Meet the expert: Streamline & scale Infrastructure as Code (IaC) Across Hybrid Cloud with Terraform on IBM Z](https://reg.tools.ibm.com/flow/ibm/techxchange25/sessioncatalog/page/sessioncatalog/session/1752683793127001uNMZ) | 
 | Jul 2025 | [Webinar](https://lnkd.in/g8UFnqxK) | Terraform for Z and LinuxONE: Simplify infrastructure management at scale \| [Replay](https://mediacenter.ibm.com/playlist/dedicated/189147493/1_qa3grcdb/1_ywkcr9ys) | 
 | Jun 2025 | [IBM Hursley Summit 2025](https://www.ibm.com/events/reg/flow/ibm/u3bx3fmb/landing/page/landing) | Infrastructure & Application lifecycle management: rise to the challenge with Terraform + Ansible + Z  | 
 | Mar 2025 | [Webinar](https://ibm-zcouncil.com/events/ims-mar27-25/) | IMS Insight Series – Ansible – What it is and How it can Help in Automating your work with IMS | 
