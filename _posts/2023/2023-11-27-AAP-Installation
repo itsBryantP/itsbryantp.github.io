@@ -1,0 +1,25 @@
+---
+title: "Installing Ansible Automation Platform on Linux on Z "
+categories:
+  - Blog
+tags:
+  - link
+  - Ansible
+  - z/OS 
+  - IBM Z 
+  - Red Hat
+  - Automation
+  - installation 
+  - AAP 
+---
+
+Below is just a summary of the steps I took to install Ansible Automation Platform 2.4 on a set of RHEL 9.2 VMs on Linux on Z. 
+
+- Create VMs
+- download setup installer 
+- copy to system 
+- update inventory 
+    - considerations
+- run setup.sh
+    - problems
+
